@@ -13,6 +13,7 @@
 
 <br/><br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-karthiksaraf.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://karthiksaraf.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthik_Saraf-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-saraf-6b12b4247/)
 [![Email](https://img.shields.io/badge/Email-karthiksaraf67%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthiksaraf67@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Karthik2920-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karthik2920)
