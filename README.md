@@ -105,7 +105,7 @@ I build **Python and FastAPI integrations** that connect business systems and au
 
 ### 💊 [Pharma Sales Analytics Pipeline](https://github.com/Karthik2920/pharma-sales-pipeline)
 
-- **3 PySpark AWS Glue jobs** processing **600K+ sales records** through Bronze, Silver and Gold layers as Parquet on S3
+- **3 PySpark AWS Glue jobs** moving **6 years of daily pharmacy sales** (from a ~600K-transaction Kaggle dataset) through Bronze, Silver and Gold layers as Parquet on S3
 - Schema casting, deduplication and aggregation into 3 Snowflake Gold tables for monthly trends and drug rankings
 - Databricks notebooks visualising seasonal demand, weekday performance and year-over-year trends across 8 drug categories
 
@@ -115,6 +115,8 @@ I build **Python and FastAPI integrations** that connect business systems and au
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
 ---
+
+📝 **Case studies and notes:** [karthiksaraf.dev/projects/cutover](https://karthiksaraf.dev/projects/cutover) · [all notes](https://karthiksaraf.dev/notes)
 
 **Also on GitHub:** [AnomalyVision](https://github.com/Karthik2920/anomaly-vision) (ConvLSTM autoencoder for surveillance video anomaly detection, AUC 0.82 on UCSDped2) · [Sales Analytics Pipeline](https://github.com/Karthik2920/sales-analytics-pipeline) (ETL into a star-schema warehouse with a BI dashboard)
 
