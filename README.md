@@ -62,6 +62,24 @@ I build **Python and FastAPI integrations** that connect business systems and au
 
 ## 🚀 Featured Projects
 
+### 🎙️ [Prepd · Practise Your Interview Out Loud](https://karthiksaraf.dev/prepd) &nbsp; [![Try it](https://img.shields.io/badge/Try_it-▶-0071e3?style=flat-square)](https://karthiksaraf.dev/prepd)
+
+> Say it here before you say it there.
+
+[![Prepd's interviewer, Maya, at her desk](https://raw.githubusercontent.com/Karthik2920/prepd-download/main/docs/share.jpg)](https://karthiksaraf.dev/prepd)
+
+- A Mac app that reads your resume and the job, interviews you **in a human voice**, and gives you **one thing to fix**
+- Speech recognition, voices and a free AI model all run **on the Mac**, so resumes and recordings stay there
+- Plain code checks the AI: quotes must match what you really said, and made-up numbers are flagged
+- **125 automated tests**, plus 6 click-throughs of the real app. [Case study](https://karthiksaraf.dev/projects/prepd) · [Download](https://github.com/Karthik2920/prepd-download)
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
 ### 🔁 [Cutover · Recoverable CRM Migration Platform](https://github.com/Karthik2920/cutover) &nbsp; [![Live demo](https://img.shields.io/badge/Live_demo-▶-0071e3?style=flat-square)](https://karthiksaraf.dev/#demos)
 
 > Migrations that survive being killed halfway.
