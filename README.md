@@ -71,7 +71,7 @@ I build **Python and FastAPI integrations** that connect business systems and au
 - A Mac app that reads your resume and the job, interviews you **in a human voice**, and gives you **one thing to fix**
 - Speech recognition, voices and a free AI model all run **on the Mac**, so resumes and recordings stay there
 - Plain code checks the AI: quotes must match what you really said, and made-up numbers are flagged
-- **125 automated tests**, plus 6 click-throughs of the real app. [Case study](https://karthiksaraf.dev/projects/prepd) · [Download](https://github.com/Karthik2920/prepd-download)
+- **125 automated tests**, plus 6 click-throughs of the real app. [Code](https://github.com/Karthik2920/prepd) · [Case study](https://karthiksaraf.dev/projects/prepd) · [Download](https://github.com/Karthik2920/prepd-download)
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
